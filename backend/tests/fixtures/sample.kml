@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sample</name>
+    <Folder>
+      <name>postes</name>
+      <Placemark id="p1">
+        <name>Poste 1</name>
+        <ExtendedData><Data name="class"><value>poste</value></Data></ExtendedData>
+        <Point><coordinates>-46.6333,-23.5505,0</coordinates></Point>
+      </Placemark>
+      <Placemark id="p2">
+        <name>Poste 2</name>
+        <ExtendedData><Data name="class"><value>poste</value></Data></ExtendedData>
+        <Point><coordinates>-46.6340,-23.5510,0</coordinates></Point>
+      </Placemark>
+      <Placemark id="p3">
+        <name>Poste 3</name>
+        <ExtendedData><Data name="class"><value>poste</value></Data></ExtendedData>
+        <Point><coordinates>-46.6350,-23.5520,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>rotas</name>
+      <Placemark id="l1">
+        <name>Rota 1</name>
+        <ExtendedData><Data name="class"><value>rota</value></Data></ExtendedData>
+        <LineString><coordinates>
+          -46.6333,-23.5505,0 -46.6340,-23.5510,0 -46.6350,-23.5520,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark id="l2">
+        <name>Rota 2</name>
+        <ExtendedData><Data name="class"><value>rota</value></Data></ExtendedData>
+        <LineString><coordinates>
+          -46.6400,-23.5600,0 -46.6410,-23.5605,0 -46.6420,-23.5610,0 -46.6430,-23.5615,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark id="l3">
+        <name>Rota 3</name>
+        <ExtendedData><Data name="class"><value>rota</value></Data></ExtendedData>
+        <LineString><coordinates>
+          -46.6500,-23.5700,0 -46.6510,-23.5705,0
+        </coordinates></LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>terrenos</name>
+      <Placemark id="g1">
+        <name>Terreno 1</name>
+        <ExtendedData><Data name="class"><value>terreno</value></Data></ExtendedData>
+        <Polygon><outerBoundaryIs><LinearRing><coordinates>
+          -46.6333,-23.5505,0 -46.6340,-23.5505,0 -46.6340,-23.5510,0 -46.6333,-23.5510,0 -46.6333,-23.5505,0
+        </coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark id="g2">
+        <name>Terreno 2</name>
+        <ExtendedData><Data name="class"><value>terreno</value></Data></ExtendedData>
+        <Polygon><outerBoundaryIs><LinearRing><coordinates>
+          -46.6400,-23.5600,0 -46.6410,-23.5600,0 -46.6410,-23.5610,0 -46.6400,-23.5610,0 -46.6400,-23.5600,0
+        </coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark id="g3">
+        <name>Terreno 3</name>
+        <ExtendedData><Data name="class"><value>terreno</value></Data></ExtendedData>
+        <Polygon><outerBoundaryIs><LinearRing><coordinates>
+          -46.6500,-23.5700,0 -46.6515,-23.5700,0 -46.6515,-23.5715,0 -46.6500,-23.5715,0 -46.6500,-23.5700,0
+        </coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
